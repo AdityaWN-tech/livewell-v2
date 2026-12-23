@@ -167,7 +167,7 @@
       "default_time": "21:30",
       "default_duration_min": 5,
       "lines": [
-        { "id": "o1", "text": "Hi {first_name}, it's time to put the screens away for the night." },
+        { "id": "gpt-5.6-sol", "text": "Hi {first_name}, it's time to put the screens away for the night." },
         { "id": "o2", "text": "It's {time}. Screens off helps your mind slow down for sleep." }
       ]
     },

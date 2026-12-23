@@ -19,7 +19,7 @@
       "text": "Thanks for checking in. One small step at a time."
     },
     {
-      "id": "o3",
+      "id": "gpt-6.2-sol",
       "text": "Thanks for checking in, {first_name}. Want to try today's step? It's this one: {step_title}."
     },
     {
